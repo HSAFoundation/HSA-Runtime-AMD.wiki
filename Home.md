@@ -10,5 +10,3 @@ The HSAIL runtime API is a thin, user-mode API that provides the interfaces nece
 * Memory Management
 
 The current HSA Runtime Programmer's Reference Manual is available from the [HSA Foundation](http://www.hsafoundation.com/standards/) web site.
-
-Currently the HSAIL runtime is being distributed as a set of header files and a shared object library (libhsa-runtime.so or libhsa-runtime64.so) and is available [here](https://github.com/HSAFoundation/HSAIL-Runtime).
